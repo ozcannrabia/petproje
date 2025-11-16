@@ -1,0 +1,800 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-teal: #4A8C98;
+    --primary-dark: #2b4c5c;
+    --primary-orange: #D95B5B;
+    --text-dark: #333;
+    --text-light: #666;
+    --bg-light: #f8f9fa;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-dark);
+    line-height: 1.6;
+    background-color: #f8f9fa;
+}
+
+/* Header Stilleri */
+/* Header Stilleri */
+header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    height: 90px;      
+    overflow: hidden;  
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px;  
+    height: 100%;
+}
+
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo img {
+    height: 140px;       /* Logo büyük kalsın */
+    width: auto;
+    margin-top: -19px; 
+    margin-top: 9px;  /* Logoyu yukarı çekiyoruz → header inceliyor */
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--primary-dark);
+    font-weight: 600;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--primary-teal);
+}
+
+.header-contact, .header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.phone-number {
+    color: var(--primary-dark);
+    font-weight: 500;
+}
+
+.btn-donate, .btn {
+    background-color: var(--primary-orange);
+    color: white;
+    padding: 12px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(217, 91, 91, 0.3);
+    border: none;
+    cursor: pointer;
+}
+
+.btn-donate:hover, .btn:hover {
+    background-color: #c74545;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(217, 91, 91, 0.4);
+}
+
+/* Main Content */
+main {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+/* Form Wrapper - Modern Stil */
+.form-wrapper {
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    max-width: 500px;
+    width: 100%;
+    margin: 40px auto;
+}
+
+.form-wrapper h2 {
+    color: var(--primary-dark);
+    font-size: 28px;
+    margin-bottom: 30px;
+    text-align: center;
+    font-weight: 700;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--primary-dark);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 18px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-teal);
+    box-shadow: 0 0 0 3px rgba(74, 140, 152, 0.1);
+}
+
+.btn-submit {
+    width: 100%;
+    background: linear-gradient(135deg, var(--primary-teal) 0%, var(--primary-dark) 100%);
+    color: white;
+    padding: 16px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(74, 140, 152, 0.3);
+}
+
+.btn-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(74, 140, 152, 0.4);
+}
+
+.forgot-password {
+    display: block;
+    text-align: right;
+    color: var(--primary-teal);
+    text-decoration: none;
+    font-size: 14px;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+/* Tab Stilleri */
+.tab-links {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+    background: #f0f0f0;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.tab-link {
+    flex: 1;
+    padding: 12px 20px;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: var(--text-light);
+    font-size: 14px;
+}
+
+.tab-link.active {
+    background: white;
+    color: var(--primary-teal);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.card-details {
+    display: flex;
+    gap: 15px;
+}
+
+/* Success Page */
+.success-wrapper {
+    background: white;
+    padding: 60px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 500px;
+    margin: 40px auto;
+}
+
+.checkmark {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 30px auto;
+    animation: scaleIn 0.5s ease;
+}
+
+.checkmark span {
+    color: white;
+    font-size: 48px;
+    font-weight: bold;
+}
+
+@keyframes scaleIn {
+    0% {
+        transform: scale(0);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.success-wrapper h3 {
+    color: var(--primary-dark);
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.btn-home {
+    background: var(--primary-teal);
+    color: white;
+    padding: 14px 35px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.btn-home:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+/* Admin Panel Stilleri */
+.admin-panel-main {
+    background: var(--bg-light);
+    min-height: calc(100vh - 80px);
+    padding: 40px 20px;
+}
+
+.admin-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.admin-container h1 {
+    color: var(--primary-dark);
+    font-size: 36px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.panel-section {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.panel-header h3 {
+    color: var(--primary-dark);
+    font-size: 24px;
+}
+
+.btn-add {
+    background: var(--primary-teal);
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-add:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.btn-action {
+    background: var(--primary-teal);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.btn-action:hover {
+    background: var(--primary-dark);
+}
+
+.btn-action.secondary {
+    background: #6c757d;
+}
+
+.btn-action.secondary:hover {
+    background: #5a6268;
+}
+
+.btn-start-shift {
+    background: #4CAF50;
+}
+
+.btn-start-shift:hover {
+    background: #45a049;
+}
+
+.btn-end-shift {
+    background: var(--primary-orange);
+}
+
+.btn-end-shift:hover {
+    background: #c74545;
+}
+
+/* Table Stilleri */
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: linear-gradient(135deg, var(--primary-teal) 0%, var(--primary-dark) 100%);
+    color: white;
+}
+
+thead th {
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+tbody tr {
+    border-bottom: 1px solid #e0e0e0;
+    transition: all 0.3s ease;
+}
+
+tbody tr:hover {
+    background: #f8f9fa;
+}
+
+tbody td {
+    padding: 15px;
+    font-size: 14px;
+    color: var(--text-dark);
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-edit, .btn-delete {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+.btn-edit {
+    background: #ffc107;
+    color: white;
+}
+
+.btn-edit:hover {
+    background: #e0a800;
+}
+
+.btn-delete {
+    background: var(--primary-orange);
+    color: white;
+}
+
+.btn-delete:hover {
+    background: #c74545;
+}
+
+/* Status Badges */
+.status {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.status-ok {
+    background: #d4edda;
+    color: #155724;
+}
+
+.status-warning {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.status-critical {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.status-active {
+    background: #cfe2ff;
+    color: #084298;
+}
+
+.status-leave {
+    background: #e2e3e5;
+    color: #41464b;
+}
+
+/* Sahiplenme Listesi */
+.container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.container h1 {
+    color: var(--primary-dark);
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.cta-text {
+    color: var(--text-light);
+    font-size: 18px;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.pet-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.pet-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.pet-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.pet-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.pet-card-content {
+    padding: 20px;
+}
+
+.pet-card-content h3 {
+    color: var(--primary-dark);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.pet-card-content p {
+    color: var(--text-light);
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.pet-card-actions {
+    padding: 0 20px 20px;
+    display: flex;
+    gap: 10px;
+}
+
+/* About Us - Hakkımızda Sayfası */
+.about-us-container {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+.about-us-container h1 {
+    font-size: 38px;
+    color: var(--primary-dark);
+    margin-bottom: 30px;
+    text-align: center;
+    line-height: 1.3;
+}
+
+.about-us-container .lead {
+    font-size: 20px;
+    color: var(--text-dark);
+    line-height: 1.8;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+.about-us-container p {
+    font-size: 17px;
+    color: var(--text-light);
+    line-height: 1.9;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.about-us-container strong {
+    color: var(--primary-teal);
+    font-weight: 600;
+}
+
+.team-section {
+    margin-top: 60px;
+    padding-top: 40px;
+    border-top: 2px solid #e0e0e0;
+}
+
+.team-section h2 {
+    font-size: 32px;
+    color: var(--primary-dark);
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.team-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.team-member {
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.team-member:hover {
+    transform: translateY(-10px);
+}
+
+.team-member img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    display: block;
+    border: 5px solid var(--primary-teal);
+    box-shadow: 0 10px 30px rgba(74, 140, 152, 0.3);
+    transition: all 0.3s ease;
+    object-fit: cover;
+}
+
+.team-member:hover img {
+    border-color: var(--primary-orange);
+    box-shadow: 0 15px 40px rgba(217, 91, 91, 0.4);
+    transform: scale(1.05);
+}
+
+.team-member h3 {
+    color: var(--primary-dark);
+    font-size: 22px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.team-member p {
+    color: var(--primary-teal);
+    font-weight: 600;
+    font-size: 15px;
+    margin: 0;
+    text-align: center;
+}
+
+/* About Us - Geliştirici Kartları */
+.about-section {
+    max-width: 1400px;
+    margin: 60px auto;
+    padding: 0 40px;
+    text-align: center;
+}
+
+.about-section h2 {
+    font-size: 36px;
+    color: var(--primary-dark);
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    font-size: 18px;
+    color: var(--text-light);
+    max-width: 800px;
+    margin: 0 auto 50px;
+    line-height: 1.8;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    margin-top: 50px;
+}
+
+.team-member {
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.team-member:hover {
+    transform: translateY(-10px);
+}
+
+.team-member-photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    overflow: hidden;
+    border: 5px solid var(--primary-teal);
+    box-shadow: 0 10px 30px rgba(74, 140, 152, 0.3);
+    transition: all 0.3s ease;
+}
+
+.team-member:hover .team-member-photo {
+    border-color: var(--primary-orange);
+    box-shadow: 0 15px 40px rgba(217, 91, 91, 0.4);
+}
+
+.team-member-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.team-member h3 {
+    color: var(--primary-dark);
+    font-size: 22px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.team-member p {
+    color: var(--text-light);
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.team-member .role {
+    color: var(--primary-teal);
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        padding: 15px 20px;
+    }
+
+    .nav-links {
+        gap: 20px;
+        font-size: 14px;
+        order: 3;
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    .form-wrapper {
+        padding: 30px 20px;
+    }
+
+    .admin-container h1 {
+        font-size: 28px;
+    }
+
+    .panel-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .table-container {
+        overflow-x: scroll;
+    }
+
+    .pet-gallery {
+        grid-template-columns: 1fr;
+    }
+}

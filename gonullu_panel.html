@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gönüllü Paneli - Petify</title>
+    <link rel="stylesheet" href="stil.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="images/logogüncel.png" alt="Petify Logo">
+               
+            </a>
+            <div class="header-contact">
+                <span style="color: white; margin-right: 20px;">Hoş Geldiniz, Gönüllümüz!</span>
+                <a href="index.html" class="btn btn-donate" style="background-color: #d90429;">ÇIKIŞ YAP</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="admin-panel-main">
+        <div class="admin-container">
+            <h1>Gönüllü Vardiya Takip Paneli</h1>
+
+            <div class="panel-section">
+                <div class="panel-header">
+                    <h3>Haftalık Vardiya Tablosu</h3>
+                    <div>
+                        <button class="btn-action btn-start-shift"><i class="fas fa-play"></i> Vardiyamı Başlat</button>
+                        <button class="btn-action btn-end-shift"><i class="fas fa-stop"></i> Vardiyamı Bitir</button>
+                    </div>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Ad Soyad</th>
+                                <th>Giriş Saati</th>
+                                <th>Çıkış Saati</th>
+                                <th>Tarih</th>
+                                <th>Durum</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Ayşe Yılmaz</td>
+                                <td>09:02</td>
+                                <td>-</td>
+                                <td>13.10.2025</td>
+                                <td><span class="status status-active">Vardiyada</span></td>
+                            </tr>
+                            <tr>
+                                <td>Ali Veli</td>
+                                <td>-</td>
+                                <td>-</td>
+                                <td>13.10.2025</td>
+                                <td><span class="status status-leave">İzinli</span></td>
+                            </tr>
+                             <tr>
+                                <td>Fatma Kaya</td>
+                                <td>09:05</td>
+                                <td>13:10</td>
+                                <td>12.10.2025</td>
+                                <td><span class="status status-ok">Tamamlandı</span></td>
+                            </tr>
+                            <tr>
+                                <td>Mehmet Öz</td>
+                                <td>13:00</td>
+                                <td>17:05</td>
+                                <td>12.10.2025</td>
+                                <td><span class="status status-ok">Tamamlandı</span></td>
+                            </tr>
+                            <tr>
+                                <td>Zeynep Çelik</td>
+                                <td>-</td>
+                                <td>-</td>
+                                <td>13.10.2025</td>
+                                <td><span class="status">Bekleniyor</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>

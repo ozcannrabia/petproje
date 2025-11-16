@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petify - Her Pati İçin Fark Yarat</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header Stilleri */
+header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    /* Header’ı inceltiyoruz */
+    height: 90px;
+    overflow: hidden;
+    padding: 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+
+    /* Üst-alt boşluğu kaldırıp header’ı incelttik */
+    padding: 0 40px;
+    height: 100%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo img {
+    height: 140px;       /* Logo büyük kalsın */
+    width: auto;
+    margin-top: -19px; 
+    margin-top: 9px;  /* Logoyu yukarı çekiyoruz → header inceliyor */
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #2b4c5c;
+    font-weight: 600;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #4A8C98;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+        .phone-number {
+            color: #2b4c5c;
+            font-weight: 500;
+        }
+
+        .btn-donate {
+            background-color: #D95B5B;
+            color: white;
+            padding: 12px 28px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(217, 91, 91, 0.3);
+        }
+
+        .btn-donate:hover {
+            background-color: #c74545;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(217, 91, 91, 0.4);
+        }
+
+        /* Hero Section */
+        .hero-section {
+            position: relative;
+            height: 850px;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .hero-background {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 99%;
+            z-index: -1;
+        }
+
+        .hero-background img {
+            width: 100%;
+            height: 94%;
+            object-fit: cover;
+            filter: brightness(0.95);
+        }
+
+        .hero-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 40px;
+            width: 80%;
+        }
+
+        .hero-text {
+            max-width: 600px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 50px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+        }
+
+        .hero-text h1 {
+            font-size: 48px;
+            color: #2b4c5c;
+            margin-bottom: 25px;
+            line-height: 1.2;
+            font-weight: 700;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 35px;
+            line-height: 1.7;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #4A8C98 0%, #2b4c5c 100%);
+            color: white;
+            padding: 16px 40px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 18px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(74, 140, 152, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(74, 140, 152, 0.4);
+        }
+
+        /* Info Section */
+        .info-section {
+            max-width: 1400px;
+            margin: 80px auto;
+            padding: 0 40px;
+            text-align: center;
+        }
+
+        .info-section h2 {
+            font-size: 36px;
+            color: #2b4c5c;
+            margin-bottom: 20px;
+        }
+
+        .info-section p {
+            font-size: 18px;
+            color: #666;
+            max-width: 800px;
+            margin: 0 auto 50px;
+            line-height: 1.8;
+        }
+
+        .action-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .action-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .action-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+
+        .action-card h3 {
+            font-size: 24px;
+            color: #2b4c5c;
+            margin-bottom: 15px;
+        }
+
+        .action-card p {
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+
+        .action-card .btn-card {
+            background-color: #4A8C98;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .action-card:hover .btn-card {
+            background-color: #2b4c5c;
+        }
+
+        .card-donate { border-top: 4px solid #D95B5B; }
+        .card-volunteer { border-top: 4px solid #4A8C98; }
+        .card-admin { border-top: 4px solid #2b4c5c; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-wrap: wrap;
+                padding: 15px 20px;
+            }
+
+            .nav-links {
+                gap: 20px;
+                font-size: 14px;
+            }
+
+            .hero-text {
+                padding: 30px;
+            }
+
+            .hero-text h1 {
+                font-size: 32px;
+            }
+
+            .action-cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">
+                <img src="images/logogüncel.png" alt="Petify Logo">
+            </a>
+            <ul class="nav-links">
+                <li><a href="about.html">HAKKIMIZDA</a></li>
+                <li><a href="giris.html">GİRİŞ YAP</a></li>
+                <li><a href="signup.html">KAYIT OL</a></li>
+            </ul>
+            <div class="header-right">
+                <span class="phone-number">+90 512 345 67 89</span>
+                <a href="bagis.html" class="btn-donate">İYİLİK YAP!</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-background">
+                <img src="images/kediiiiiii.jpg" alt="Kedi">
+            </div>
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Dostlarımızın sağlığı ve yaşam döngüsü, verilerimizle güvende!</h1>
+                    <p>Her pati için fark yaratıyoruz. Sokak hayvanlarının sağlık kayıtlarını dijital ortamda güvenle saklıyor, onların daha iyi bir yaşam sürmesine katkı sağlıyoruz.</p>
+                    <a href="bagis.html" class="btn-primary">
+                        Destek Ol →
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Info Section -->
+        <section class="info-section">
+            <h2>Neler Yapabilirsiniz?</h2>
+            <p>İyilik yaparak mama bağışı yapabilir, bir kedi sahiplenebilir, gönüllü olarak verifikasyonları görüntüleyebilir veya yönetici olarak stok kayıtlarını inceleyebilirsiniz.</p>
+
+            <div class="action-cards">
+                <div class="action-card card-donate">
+                    <h3>İyilik Yap</h3>
+                    <p>Mama bağışı yaparak dostlarımıza destek olun. Her bağış bir can kurtarır.</p>
+                    <a href="bagis.html" class="btn-card">Bağış Yap</a>
+                </div>
+
+                <div class="action-card card-volunteer">
+                    <h3>Gönüllü Ol</h3>
+                    <p>Gönüllü olarak verifikasyonları görüntüleyin ve süreçlere katılın.</p>
+                    <a href="giris.html" class="btn-card">Giriş Yap</a>
+                </div>
+
+                <div class="action-card card-admin">
+                    <h3>Yönetici Paneli</h3>
+                    <p>Stok kayıtlarını ve tüm verileri yönetici panelinizden kontrol edin.</p>
+                    <a href="admin_giris.html" class="btn-card">Panel</a>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
